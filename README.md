@@ -425,27 +425,8 @@ The resulting visualization can be used to investigate whether samples belonging
 siamese-mnist/
 │
 ├── README.md
-│
-├── siamese_mnist.ipynb
-│
-├── results/
-│   ├── models/
-│   │   ├── siamese_model.keras
-│   │   └── siamese_encoder.keras
-│   │
-│   ├── plots/
-│   │   ├── sample_pairs.png
-│   │   ├── training_loss.png
-│   │   ├── confusion_matrix.png
-│   │   ├── roc_curve.png
-│   │   ├── distance_distribution.png
-│   │   └── embedding_visualization.png
-│   │
-│   └── predictions/
-│       └── example_predictions.png
-│
-└── report/
-    └── siamese_network_report.pdf
+└── siamese_mnist.ipynb
+    
 ```
 
 The exact structure may evolve as the experiment develops.
